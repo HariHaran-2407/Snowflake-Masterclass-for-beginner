@@ -1,4 +1,4 @@
-```markdown
+
 # ❄️ Snowflake – Beginner to Advanced Notes
 
 ## 1. What is Snowflake?
